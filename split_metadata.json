@@ -1,0 +1,69 @@
+{
+    "random_state": 42,
+    "feature_columns": [
+        "proto",
+        "service",
+        "duration",
+        "orig_bytes",
+        "resp_bytes",
+        "conn_state",
+        "missed_bytes",
+        "orig_pkts",
+        "orig_ip_bytes",
+        "resp_pkts",
+        "resp_ip_bytes"
+    ],
+    "categorical_columns": [
+        "proto",
+        "service",
+        "conn_state"
+    ],
+    "numeric_columns": [
+        "duration",
+        "orig_bytes",
+        "resp_bytes",
+        "missed_bytes",
+        "orig_pkts",
+        "orig_ip_bytes",
+        "resp_pkts",
+        "resp_ip_bytes"
+    ],
+    "rf": {
+        "train_rows": 1637324,
+        "test_rows": 409331,
+        "iot23_test_rows": 409331,
+        "botiot_test_rows": 46655,
+        "combined_test_rows": 246655,
+        "train_label_distribution": {
+            "1": 837324,
+            "0": 800000
+        },
+        "test_label_distribution": {
+            "1": 209331,
+            "0": 200000
+        }
+    },
+    "if": {
+        "benign_train_rows": 1000000,
+        "iot23_test_rows": 100000,
+        "botiot_test_rows": 46655,
+        "combined_test_rows": 96655,
+        "benign_train_distribution": {
+            "0": 1000000
+        },
+        "iot23_test_distribution": {
+            "1": 50000,
+            "0": 50000
+        },
+        "combined_test_distribution": {
+            "0": 50000,
+            "1": 46655
+        }
+    },
+    "notes": [
+        "Random Forest encoders are fitted on training data only to avoid leakage.",
+        "Isolation Forest is trained only on benign IoT-23 rows.",
+        "Bot-IoT is malicious-only and is used as an external attack dataset.",
+        "Chunk-based sampling is used for scalability on large CSV files."
+    ]
+}

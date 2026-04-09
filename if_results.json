@@ -1,0 +1,99 @@
+{
+    "if_iot23_test": {
+        "dataset": "IF IoT-23 Test",
+        "rows": 100000,
+        "accuracy": 0.57709,
+        "precision_weighted": 0.7581189540741136,
+        "recall_weighted": 0.57709,
+        "f1_weighted": 0.4871736959247712,
+        "confusion_matrix": [
+            [
+                49791,
+                209
+            ],
+            [
+                42082,
+                7918
+            ]
+        ],
+        "classification_report": {
+            "0": {
+                "precision": 0.5419546547952064,
+                "recall": 0.99582,
+                "f1-score": 0.7019094542301918,
+                "support": 50000.0
+            },
+            "1": {
+                "precision": 0.9742832533530208,
+                "recall": 0.15836,
+                "f1-score": 0.27243793761935076,
+                "support": 50000.0
+            },
+            "accuracy": 0.57709,
+            "macro avg": {
+                "precision": 0.7581189540741136,
+                "recall": 0.57709,
+                "f1-score": 0.4871736959247713,
+                "support": 100000.0
+            },
+            "weighted avg": {
+                "precision": 0.7581189540741136,
+                "recall": 0.57709,
+                "f1-score": 0.4871736959247712,
+                "support": 100000.0
+            }
+        }
+    },
+    "if_botiot_attack_only": {
+        "dataset": "IF Bot-IoT Test",
+        "rows": 50000,
+        "attack_detection_rate": 1.0,
+        "predicted_malicious": 50000,
+        "predicted_benign": 0
+    },
+    "if_combined_test": {
+        "dataset": "IF Combined Test",
+        "rows": 100000,
+        "accuracy": 0.99791,
+        "precision_weighted": 0.9979186998346911,
+        "recall_weighted": 0.99791,
+        "f1_weighted": 0.997909990870631,
+        "confusion_matrix": [
+            [
+                49791,
+                209
+            ],
+            [
+                0,
+                50000
+            ]
+        ],
+        "classification_report": {
+            "0": {
+                "precision": 1.0,
+                "recall": 0.99582,
+                "f1-score": 0.9979056227515507,
+                "support": 50000.0
+            },
+            "1": {
+                "precision": 0.995837399669382,
+                "recall": 1.0,
+                "f1-score": 0.9979143589897115,
+                "support": 50000.0
+            },
+            "accuracy": 0.99791,
+            "macro avg": {
+                "precision": 0.997918699834691,
+                "recall": 0.9979100000000001,
+                "f1-score": 0.997909990870631,
+                "support": 100000.0
+            },
+            "weighted avg": {
+                "precision": 0.9979186998346911,
+                "recall": 0.99791,
+                "f1-score": 0.997909990870631,
+                "support": 100000.0
+            }
+        }
+    }
+}
